@@ -58,16 +58,16 @@ For more information, please refer to the paper.
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/TIFS.2025.3612149).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1109/TIFS.2025.3612149) · [Google Scholar](https://scholar.google.com/scholar?q=%22LMAE4Eth%3A+Generalizable+and+Robust+Ethereum+Fraud+Detection+by+Exploring+Transaction+Semantics+and+Masked+Graph+Embedding%22)
 
 ```bibtex
 @article{jia2025lmae4eth,
-  title = {{LMAE4Eth}: Generalizable and Robust {Ethereum} Fraud Detection by Exploring Transaction Semantics and Masked Graph Embedding},
-  author = {Jia, Yifan and Wang, Yanbin and Sun, Jianguo and Tian, Ye and Qian, Peng},
-  journal = {IEEE Transactions on Information Forensics and Security},
-  year = {2025},
-  volume = {20},
-  pages = {10260--10274},
-  doi = {10.1109/TIFS.2025.3612149}
+  title={Lmae4eth: Generalizable and robust ethereum fraud detection by exploring transaction semantics and masked graph embedding},
+  author={Jia, Yifan and Wang, Yanbin and Sun, Jianguo and Tian, Ye and Qian, Peng},
+  journal={IEEE Transactions on Information Forensics and Security},
+  year={2025},
+  publisher={IEEE}
 }
 ```
