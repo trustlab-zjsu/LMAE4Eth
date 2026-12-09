@@ -56,3 +56,18 @@ For more information, please refer to the paper.
 | **Ours**     | **0.9024**               | **0.8889**            | **0.8960**        | **0.9204**          | **0.7903**        | **0.8397**     | **0.8143**  | **0.8641**   | **0.8123**        | **0.7885**     | **0.8002** | **0.8487**   |
 | **Improv. (%)** | 4.8                    | 4.17                  | 12.07             | 8.14                | -1.8              | 0.49           | 10.72      | 7.91         | 1.72              | -1.74          | 6.49       | 4.23         |
 
+## Citation
+
+If you use this work, please cite the [paper](https://doi.org/10.1109/TIFS.2025.3612149).
+
+```bibtex
+@article{jia2025lmae4eth,
+  title = {{LMAE4Eth}: Generalizable and Robust {Ethereum} Fraud Detection by Exploring Transaction Semantics and Masked Graph Embedding},
+  author = {Jia, Yifan and Wang, Yanbin and Sun, Jianguo and Tian, Ye and Qian, Peng},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year = {2025},
+  volume = {20},
+  pages = {10260--10274},
+  doi = {10.1109/TIFS.2025.3612149}
+}
+```
