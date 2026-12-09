@@ -58,8 +58,6 @@ For more information, please refer to the paper.
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/TIFS.2025.3612149) · [Google Scholar](https://scholar.google.com/scholar?q=%22LMAE4Eth%3A+Generalizable+and+Robust+Ethereum+Fraud+Detection+by+Exploring+Transaction+Semantics+and+Masked+Graph+Embedding%22)
 
 ```bibtex
